@@ -170,7 +170,6 @@ const App = (() => {
 
   // ---- init ----
   async function init() {
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
 
     await loadManifest();
     renderHome();

@@ -161,5 +161,5 @@ scorecard is also downloadable as a PDF.
 
 ## License / signature
 
-&copy; Integral MASS. Prepared by Jefferson Richards — jefferson@richards.plus.
+&copy; 2027 Integral Mass. All rights reserved. Prepared by Jefferson Richards — jefferson@richards.plus.
 Signature links are shared with [state.riskrunners.com](https://state.riskrunners.com).
